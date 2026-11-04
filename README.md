@@ -18,7 +18,7 @@ podaci izgubiti nakon novog deploya.
 
 Za dodavanje, uređivanje ili brisanje posta na Railwayu treba postaviti varijablu
 `ApiKey`. Ključ se upisuje u polje **Admin API ključ** i čuva samo u trenutnoj
-kartici preglednika.
+kartici preglednika. (potrebno je maknuti tu funkionalnost s vremeneom)
 
 **STRANICA NA**
 www.vitoprpic.blog
