@@ -13,6 +13,8 @@ import { FormsModule } from '@angular/forms';
 import { firstValueFrom } from 'rxjs';
 import { ApiPost, BlogApiService, SavePostRequest } from './blog-api.service';
 import { Post, PostCard } from './post-card/post-card';
+import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
+import { faGithub, faLinkedin } from '@fortawesome/free-brands-svg-icons';
 
 interface PostDraft {
   title: string;
@@ -22,7 +24,7 @@ interface PostDraft {
 
 @Component({
   selector: 'app-root',
-  imports: [DatePipe, FormsModule, PostCard],
+  imports: [DatePipe, FormsModule, PostCard, FontAwesomeModule],
   styleUrl: './app.scss',
   templateUrl: './app.html',
 })
@@ -44,6 +46,8 @@ export class App implements OnInit {
   protected readonly pendingDeleteId = signal<number | null>(null);
   protected readonly editingPostId = signal<number | null>(null);
   protected apiKey = this.readApiKey();
+  protected readonly faGithub = faGithub;
+  protected readonly faLinkedin = faLinkedin;
 
   private readonly ownerId = signal<number | null>(null);
 
